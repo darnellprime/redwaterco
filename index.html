@@ -1,48 +1,516 @@
+# RED WATER CO. — FULL WEBSITE FILES
+
+## index.html
+
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Red Water Co.</title>
-  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <header class="hero">
+  <header class="hero" id="home">
     <nav>
-      <h1>RED WATER CO.</h1>
+      <div>
+        <h1>RED WATER CO.</h1>
+        <p>EST. 051326</p>
+      </div>
+
       <ul>
-        <li><a href="#">Home</a></li>
-        <li><a href="#">Shop</a></li>
-        <li><a href="#">Lookbook</a></li>
-        <li><a href="#">About</a></li>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#lookbook">Lookbook</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
 
     <div class="hero-content">
-      <h2>EST. 051326</h2>
-      <p>Built Different.</p>
-      <button>SHOP NOW</button>
+      <p class="small-text">PREMIUM STREETWEAR</p>
+      <h2>RED WATER CO.</h2>
+      <span>Built Different.</span>
+
+      <div class="hero-buttons">
+        <a href="#shop" class="btn red-btn">SHOP NOW</a>
+        <a href="#lookbook" class="btn dark-btn">LOOKBOOK</a>
+      </div>
     </div>
   </header>
 
-  <section class="featured">
-    <h2>Featured Drop</h2>
+  <section class="feature-bar">
+    <div>Premium Quality</div>
+    <div>Luxury Streetwear</div>
+    <div>Worldwide Shipping</div>
+  </section>
+
+  <section class="shop" id="shop">
+    <div class="section-title">
+      <p>FEATURED DROP</p>
+      <h3>NEW ARRIVALS</h3>
+    </div>
 
     <div class="products">
+
       <div class="card">
-        <img src="assets/shirts/shirt1.png" alt="">
-        <h3>Red Water Heavy Tee</h3>
-        <p>$35</p>
+        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=1200&auto=format&fit=crop">
+        <div class="card-info">
+          <h4>Heavyweight Tee</h4>
+          <p>$35</p>
+          <button>Add To Cart</button>
+        </div>
       </div>
 
       <div class="card">
-        <img src="assets/shirts/shirt2.png" alt="">
-        <h3>Outlaw Hoodie</h3>
-        <p>$60</p>
+        <img src="https://images.unsplash.com/photo-1503341504253-dff4815485f1?q=80&w=1200&auto=format&fit=crop">
+        <div class="card-info">
+          <h4>Outlaw Hoodie</h4>
+          <p>$60</p>
+          <button>Add To Cart</button>
+        </div>
       </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1521369909029-2afed882baee?q=80&w=1200&auto=format&fit=crop">
+        <div class="card-info">
+          <h4>Red Water Hat</h4>
+          <p>$28</p>
+          <button>Add To Cart</button>
+        </div>
+      </div>
+
     </div>
   </section>
 
+  <section class="about" id="about">
+    <div class="about-text">
+      <p>ABOUT THE BRAND</p>
+      <h3>Built Different.</h3>
+
+      <span>
+        Red Water Co. blends western grit with modern streetwear.
+        Every piece is designed for people who stand out and move different.
+      </span>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?q=80&w=1400&auto=format&fit=crop">
+  </section>
+
+  <section class="lookbook" id="lookbook">
+    <div class="section-title">
+      <p>EDITORIAL</p>
+      <h3>LOOKBOOK</h3>
+    </div>
+
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1504593811423-6dd665756598?q=80&w=1200&auto=format&fit=crop">
+      <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=1200&auto=format&fit=crop">
+      <img src="https://images.unsplash.com/photo-1495385794356-15371f348c31?q=80&w=1200&auto=format&fit=crop">
+      <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1200&auto=format&fit=crop">
+      <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?q=80&w=1200&auto=format&fit=crop">
+      <img src="https://images.unsplash.com/photo-1495121605193-b116b5b9c5fe?q=80&w=1200&auto=format&fit=crop">
+    </div>
+  </section>
+
+  <section class="newsletter">
+    <h3>Join The Movement.</h3>
+    <p>Stay updated on future drops & collections.</p>
+
+    <div class="newsletter-box">
+      <input type="email" placeholder="Enter your email">
+      <button>Subscribe</button>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <div>
+      <h4>RED WATER CO.</h4>
+      <p>EST. 051326</p>
+    </div>
+
+    <div class="footer-links">
+      <a href="#">Instagram</a>
+      <a href="#">Discord</a>
+      <a href="#">TikTok</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
+```
+
+---
+
+## style.css
+
+```css
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #050505;
+  color: white;
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 70px;
+  z-index: 1000;
+  background: rgba(0,0,0,0.5);
+  backdrop-filter: blur(10px);
+}
+
+nav h1 {
+  color: #8b0000;
+  letter-spacing: 4px;
+}
+
+nav p {
+  color: #888;
+  font-size: 12px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 14px;
+}
+
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+  url('https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1600&auto=format&fit=crop');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.hero-content h2 {
+  font-size: 90px;
+  margin-bottom: 15px;
+}
+
+.small-text {
+  color: #a10000;
+  letter-spacing: 6px;
+  margin-bottom: 15px;
+}
+
+.hero-content span {
+  color: #ccc;
+  font-size: 20px;
+}
+
+.hero-buttons {
+  margin-top: 35px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn {
+  padding: 15px 35px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: .3s;
+}
+
+.red-btn {
+  background: #8b0000;
+  color: white;
+}
+
+.dark-btn {
+  border: 1px solid #555;
+  color: white;
+}
+
+.red-btn:hover {
+  background: #b30000;
+}
+
+.dark-btn:hover {
+  background: rgba(255,255,255,.1);
+}
+
+.feature-bar {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  text-align: center;
+  padding: 25px;
+  background: #111;
+  text-transform: uppercase;
+}
+
+.shop,
+.lookbook {
+  padding: 120px 70px;
+}
+
+.section-title p {
+  color: #8b0000;
+  letter-spacing: 4px;
+  margin-bottom: 10px;
+}
+
+.section-title h3 {
+  font-size: 50px;
+  margin-bottom: 50px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+  gap: 30px;
+}
+
+.card {
+  background: #111;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+}
+
+.card-info {
+  padding: 25px;
+}
+
+.card-info h4 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.card-info p {
+  color: #8b0000;
+  margin-bottom: 20px;
+}
+
+.card-info button {
+  width: 100%;
+  padding: 15px;
+  background: #8b0000;
+  border: none;
+  color: white;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+  padding: 120px 70px;
+  background: #0c0c0c;
+}
+
+.about img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+.about-text p {
+  color: #8b0000;
+  letter-spacing: 4px;
+  margin-bottom: 10px;
+}
+
+.about-text h3 {
+  font-size: 50px;
+  margin-bottom: 25px;
+}
+
+.about-text span {
+  color: #ccc;
+  line-height: 1.8;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+  gap: 20px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 20px;
+  transition: .4s;
+}
+
+.gallery img:hover {
+  transform: scale(1.03);
+}
+
+.newsletter {
+  text-align: center;
+  padding: 120px 20px;
+  background: #140000;
+}
+
+.newsletter h3 {
+  font-size: 60px;
+  margin-bottom: 20px;
+}
+
+.newsletter p {
+  color: #ccc;
+  margin-bottom: 35px;
+}
+
+.newsletter-box {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.newsletter input {
+  padding: 16px;
+  width: 320px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+}
+
+.newsletter button {
+  padding: 16px 30px;
+  background: #8b0000;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 70px;
+  background: black;
+}
+
+.footer-links {
+  display: flex;
+  gap: 25px;
+}
+
+.footer-links a {
+  color: #aaa;
+  text-decoration: none;
+}
+
+@media(max-width:900px) {
+
+  nav {
+    padding: 20px;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero-content h2 {
+    font-size: 55px;
+  }
+
+  .about {
+    grid-template-columns: 1fr;
+  }
+
+  footer {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .feature-bar {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+}
+```
+
+---
+
+## script.js
+
+```javascript
+console.log('Red Water Co. Loaded');
+
+const buttons = document.querySelectorAll('button');
+
+buttons.forEach(button => {
+  button.addEventListener('click', () => {
+    alert('Cart system coming soon.');
+  });
+});
+```
+
+---
+
+## GITHUB SETUP
+
+Create a folder named:
+
+```txt
+redwaterco
+```
+
+Inside the folder put:
+
+```txt
+index.html
+style.css
+script.js
+```
+
+Then upload everything to GitHub.
+
+Go to:
+
+Settings → Pages → Deploy From Branch → Main → Root → Save
+
+Your site will go live in about 1 minute.
